@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HyperClock</string>
+    <string name="xposed_description">Layered lock-screen clock customization for HiOS.</string>
+</resources>
